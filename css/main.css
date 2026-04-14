@@ -7220,6 +7220,12 @@ body.menu-open .faq-bot {
 .bg-red-600 { background-color: rgb(241 196 0 / 1); }
 .hover\:bg-red-700:hover { background-color: rgb(210 215 85 / 1); }
 
+/* Keep the page canvas white so mobile browser overscroll/safe areas do not show green */
+html,
+body {
+  background-color: #ffffff;
+}
+
 /* Responsive hardening */
 @media (max-width: 768px) {
   html,
