@@ -2182,7 +2182,7 @@ body {
       rgba(10, 64, 36, 0.58) 80%,
       rgba(170, 178, 46, 0.24) 100%
     ),
-    url('../img/imagen\ hero\ tractor.jpg');
+    url('../img/ChatGPT\ Image\ 4\ may\ 2026\,\ 05_00_51\ p.m..png');
   background-size: 104% auto;
   background-position: 54% center;
   background-attachment: scroll;
@@ -3144,7 +3144,7 @@ body {
   object-fit: cover;
   object-position: center;
   background: transparent;
-  border-radius: 1rem;
+  border-radius: 0;
   border: 4px solid #ffffff;
   box-shadow: none;
   display: block;
@@ -3212,19 +3212,19 @@ body {
   transform: translate3d(0, 0, 0);
 }
 
-#story.story-cert .story-cert__gallery-frame.story-cert__gallery-item--main,
-#story.story-cert .story-cert__gallery-item--main {
-  border-radius: 0.5rem;
+#story.story-cert .story-cert__gallery .story-cert__gallery-frame.story-cert__gallery-item--main,
+#story.story-cert .story-cert__gallery .story-cert__gallery-item--main .story-cert__gallery-image {
+  border-radius: 1rem 0 0 1rem;
 }
 
-#story.story-cert .story-cert__gallery-frame.story-cert__gallery-item--top,
-#story.story-cert .story-cert__gallery-item--top {
-  border-radius: 0.5rem;
+#story.story-cert .story-cert__gallery .story-cert__gallery-frame.story-cert__gallery-item--top,
+#story.story-cert .story-cert__gallery .story-cert__gallery-item--top .story-cert__gallery-image {
+  border-radius: 0 1rem 0 0;
 }
 
-#story.story-cert .story-cert__gallery-frame.story-cert__gallery-item--bottom,
-#story.story-cert .story-cert__gallery-item--bottom {
-  border-radius: 0.5rem;
+#story.story-cert .story-cert__gallery .story-cert__gallery-frame.story-cert__gallery-item--bottom,
+#story.story-cert .story-cert__gallery .story-cert__gallery-item--bottom .story-cert__gallery-image {
+  border-radius: 0 0 1rem 0;
 }
 
   #story.story-cert .story-cert__image {
@@ -3322,7 +3322,7 @@ body {
   aspect-ratio: 4 / 3;
   min-height: 400px;
   box-shadow: none;
-  border-radius: 1rem;
+  border-radius: 1rem 1rem 1rem 0;
   border: none;
 }
 
@@ -3334,7 +3334,7 @@ body {
   min-height: 235px;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: 1.3rem;
+  border-radius: 1.3rem 0 1.3rem 1.3rem;
   border: 14px solid #ffffff;
   z-index: 2;
   box-shadow: none;
@@ -4122,32 +4122,31 @@ html.js-enabled .nidera-service-spotlight__board.reveal-on-scroll--services.is-v
 .products-featured {
   position: relative;
   padding: 10rem 1rem;
-  background-color: #0d2f1b;
+  background-color: #01361d;
   background-image:
     linear-gradient(
-      45deg,
-      rgba(4, 28, 16, 0.30) 0%, 
-      rgba(7, 48, 27, 0.60) 30%,
-      rgba(10, 64, 36, 0.70) 70%,
-      rgba(170, 178, 46, 0.20) 100%
+      180deg,
+      rgba(1, 54, 29, 0.70) 0%,
+      rgba(3, 72, 39, 0.44) 42%,
+      rgba(4, 106, 56, 0.58) 100%
     ),
-    url('../img/hero\ pord.jpg');
-  background-size: 108% auto;
-  background-position: 56% center;
-  background-repeat: no-repeat, no-repeat;
+    linear-gradient(
+      90deg,
+      rgba(1, 54, 29, 0.54) 0%,
+      rgba(1, 54, 29, 0.18) 38%,
+      rgba(1, 54, 29, 0.10) 62%,
+      rgba(1, 54, 29, 0.48) 100%
+    ),
+    url('../img/DJI_0006.JPG');
+  background-size: 100% 100%, 100% 100%, cover;
+  background-position: center, center, center;
+  background-repeat: no-repeat, no-repeat, no-repeat;
   overflow: hidden;
   animation: heroBackgroundDrift 26s ease-in-out infinite alternate;
 }
 
 .products-featured::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(circle at 28% 62%, rgba(5, 36, 20, 0.2), transparent 46%),
-    radial-gradient(circle at 14% 40%, rgba(8, 86, 46, 0.12), transparent 44%),
-    radial-gradient(circle at 90% 18%, rgba(170, 178, 46, 0.08), transparent 40%),
-    linear-gradient(180deg, rgba(4, 24, 13, 0.08) 0%, rgba(4, 24, 13, 0.32) 100%);
+  content: none;
   pointer-events: none;
 }
 
@@ -6191,6 +6190,10 @@ html.js-enabled .nidera-service-spotlight__board.reveal-on-scroll--services.is-v
   flex-wrap: nowrap;
 }
 
+.contact-hub__title > span:not(.contact-hub__word-slot) {
+  word-spacing: 0.16em;
+}
+
 .contact-hub__word-slot {
   display: inline-flex;
   justify-content: center;
@@ -7317,12 +7320,12 @@ body {
   }
 
   #story.story-cert .story-cert__gallery .story-cert__gallery-frame {
-    border-radius: 0.85rem;
+    border-radius: 0;
   }
 
   #story.story-cert .story-cert__gallery .story-cert__gallery-image {
     border-width: 1.5px;
-    border-radius: 0.85rem;
+    border-radius: 0;
   }
 
   #story.story-cert .story-cert__gallery-item--main {
